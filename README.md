@@ -23,12 +23,6 @@ Feel free to contribute to my projects, I'm happy to accept pull requests!
 - Distros:     `arch`, `void`, `mint`, `debian`
 - Other stuff: `linux`, `vim`, `neovim`, `helix`
 
-<!--### misc
-- pronouns: he/him
-- wpm:      <!--S:MT_WPM-->82.7<!--E:MT_WPM--> with <!--S:MT_ACCURACY-->95.8<!--E:MT_ACCURACY-->% accuracy
-  <!--duolingo: < !--S:DUO_XP--><!--E:DUO_XP--> <!--XP-->
-<!--- codewars: <!--S:CW_HONOR-->296<!--E:CW_HONOR--> honor-->
-
 ### stats
 - stars earned:   <!--S:STARS_EARNED-->79<!--E:STARS_EARNED--> :star:
 - contributed to: <!--S:CONTRIBUTED_TO-->3<!--E:CONTRIBUTED_TO--> :handshake:
