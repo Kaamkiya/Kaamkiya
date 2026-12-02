@@ -31,14 +31,14 @@ Feel free to contribute to my projects, I'm happy to accept pull requests!
 - repo count:     <!--S:REPO_COUNT-->36<!--E:REPO_COUNT--> :package:
 - gist count:     <!--S:GIST_COUNT-->0<!--E:GIST_COUNT--> :pencil:
 - languages:<!--S:LANGUAGES-->
-    - Go: 51.01%
-    - Python: 10.41%
-    - Rust: 8.27%
-    - C: 7.92%
-    - Astro: 5.24%
-    - HTML: 5.16%
-    - JavaScript: 4.37%
-    - C++: 3.89%
+    - Go: 50.94%
+    - Python: 10.52%
+    - Rust: 8.26%
+    - C: 7.91%
+    - Astro: 5.23%
+    - HTML: 5.15%
+    - JavaScript: 4.36%
+    - C++: 3.88%
     - CSS: 1.01%
     - Makefile: 0.57%
 <!--E:LANGUAGES-->
